@@ -234,6 +234,12 @@ img{max-width:100%;display:block}
 .legalnav a:hover{background:var(--wall)}
 .legalnav a[aria-current]{background:var(--ink);color:var(--wall)}
 
+/* 404 page */
+.lost{padding:clamp(56px,8vw,120px) var(--pad)}
+.lost h1{font-size:clamp(2.3rem,7vw,5rem);max-width:12ch}
+.lost .lede{max-width:46ch}
+.lost .acts{display:flex;flex-wrap:wrap;gap:12px 18px;margin-top:28px}
+
 /* footer */
 .foot{background:var(--ink);color:#D9D2C3;padding:48px var(--pad) 56px;display:grid;gap:26px}
 @media(min-width:900px){.foot{grid-template-columns:1.4fr 2fr;align-items:end}}
